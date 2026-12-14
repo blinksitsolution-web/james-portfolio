@@ -1,0 +1,191 @@
+{
+  "seo": {
+    "title": "James Ackah-Blay | GRC & Cloud Security Compliance",
+    "description": "Portfolio of James Ackah-Blay, a GRC analyst focused on information security, IT risk, and compliance, with hands-on AWS cloud and infrastructure skills. Based in Ghana and open to remote work and relocation."
+  },
+  "nav": [
+    {
+      "name": "About",
+      "href": "#about",
+      "id": "about"
+    },
+    {
+      "name": "Elevator Pitch",
+      "href": "#elevator-pitch",
+      "id": "elevator-pitch"
+    },
+    {
+      "name": "Professional",
+      "href": "#journey",
+      "id": "journey"
+    },
+    {
+      "name": "Education",
+      "href": "#education",
+      "id": "education"
+    },
+    {
+      "name": "Skills",
+      "href": "#skills",
+      "id": "skills"
+    },
+    {
+      "name": "Projects",
+      "href": "#projects",
+      "id": "projects"
+    },
+    {
+      "name": "Testimonials",
+      "href": "#testimonials",
+      "id": "testimonials"
+    },
+    {
+      "name": "Contact",
+      "href": "#contact",
+      "id": "contact"
+    }
+  ],
+  "hero": {
+    "greeting": "👋 Hello, I'm",
+    "name": "James Ackah-Blay",
+    "headline": "GRC Analyst | Information Security | IT Risk & Compliance",
+    "badges": [
+      "GRC",
+      "Information Security",
+      "IT Risk & Compliance",
+      "AWS Cloud"
+    ],
+    "summary": "GRC analyst focused on information security, IT risk, and compliance, with hands-on AWS cloud and infrastructure skills. Based in Ghana and open to remote work and relocation.",
+    "location": "Ghana — open to remote work and relocation",
+    "image": "/profile4.png",
+    "imageAlt": "James Ackah-Blay",
+    "ctas": [
+      {
+        "label": "Get in Touch",
+        "href": "#contact",
+        "variant": "default"
+      },
+      {
+        "label": "View Projects",
+        "href": "#projects",
+        "variant": "outline"
+      },
+      {
+        "label": "View CV",
+        "href": "/cv",
+        "variant": "outline"
+      },
+      {
+        "label": "GRC portfolio",
+        "href": "https://github.com/blinksitsolution-web/CyberSecurity",
+        "variant": "outline"
+      }
+    ]
+  },
+  "about": {
+    "heading": "About Me",
+    "tabs": [
+      {
+        "id": "professional",
+        "label": "Professional",
+        "paragraphs": [
+          "GRC analyst working across information security, IT risk, and compliance, with hands-on AWS cloud and infrastructure skills. I have 4+ years in IT infrastructure as System Administrator at Kolonos BV (March 2022–present).",
+          "That work sits alongside a remote cybersecurity internship at YesYouCan Cyber Secure (CIS Windows 11 benchmark assessment and risk register, 5x5 risk methodology, Nmap enumeration, AWS CloudTrail analysis with SNS alerting, and Jenkins with OWASP Dependency-Check) and a remote DevOps internship at ExLearn Technologies (GitHub Actions CI/CD, Terraform on AWS, and Linux administration)."
+        ]
+      },
+      {
+        "id": "education",
+        "label": "Education",
+        "paragraphs": [
+          "BSc Information Technology, Ghana Communication Technology University (2019–2023), Second Class Upper. Advanced Diploma in Accounting and Finance, Institute of Commercial Management (ICM), UK (2008–2012).",
+          "Current training: YesYouCan CyberSecure GRC & IT Audit programme (July 2026 cohort, completing December 2026) and Maxim Nyansa Cybersecurity Bootcamp (October–December 2026, in progress). I also hold the Google IT Support Professional Certificate and have completed APIsec University API security courses. AWS Certified Solutions Architect – Associate is my active AWS certification."
+        ]
+      },
+      {
+        "id": "personal",
+        "label": "Personal",
+        "paragraphs": [
+          "Outside of technology, I enjoy reading about history and philosophy, which helps me develop a broader perspective on problem-solving. I'm also passionate about mentoring aspiring IT professionals and contributing to tech communities in Ghana.",
+          "In my free time, I enjoy hiking, playing chess, and cooking traditional Ghanaian dishes. I believe in maintaining a healthy work-life balance to sustain creativity and productivity."
+        ]
+      },
+      {
+        "id": "approach",
+        "label": "Approach",
+        "paragraphs": [
+          "My approach to technology is pragmatic and user-focused. I believe that infrastructure should be invisible to end-users while providing reliable, secure, and scalable foundations for applications and services.",
+          "I emphasize automation, documentation, and proactive monitoring to prevent issues before they affect users. When problems do arise, I focus on quick resolution while also addressing root causes to prevent recurrence."
+        ]
+      }
+    ]
+  },
+  "elevator": {
+    "heading": "Elevator",
+    "headingAccent": "Pitch",
+    "intro": "A short introduction to how I work across governance, risk, compliance, and cloud infrastructure.",
+    "videoSrc": "/elevated pitch.mp4",
+    "poster": "/YouTube_Thumbnaill.png",
+    "closing": "Want to learn more about my approach to GRC, information security, and cloud infrastructure? Let's connect.",
+    "ctaLabel": "Contact Me",
+    "ctaHref": "#contact"
+  },
+  "contact": {
+    "heading": "Let's Work Together",
+    "title": "Get in Touch",
+    "description": "Open to GRC, information security, IT risk, and infrastructure roles. Based in Ghana, and open to remote work and relocation.",
+    "helpHeading": "How I can help:",
+    "help": [
+      "IT risk and compliance: risk registers, control assessments, and vendor risk",
+      "Security benchmarks and technical testing, including CIS Benchmarks and ITGC testing",
+      "Cloud infrastructure on AWS, including Terraform",
+      "Systems administration across Linux and Windows Server",
+      "Automation with Python, Bash, and GitHub Actions"
+    ],
+    "formTitle": "Send a Message",
+    "formDescription": "Fill out the form below and I'll get back to you as soon as possible.",
+    "emailjs": {
+      "serviceId": "service_5m3n4yk",
+      "templateId": "template_0zkqpgb",
+      "publicKey": "pTljkOgGEKQXg8tfH"
+    }
+  },
+  "footer": {
+    "blurb": "GRC Analyst | Information Security | IT Risk & Compliance. Based in Ghana, open to remote work and relocation.",
+    "newsletter": "Subscribe for notes on security, risk, compliance, and cloud infrastructure.",
+    "blogLabel": "Blog",
+    "blogUrl": "https://medium.com/@jamesblay80",
+    "builtWith": "Built with Next.js & Tailwind CSS"
+  },
+  "social": [
+    {
+      "id": "email",
+      "label": "Email",
+      "href": "mailto:jamesblay80@gmail.com"
+    },
+    {
+      "id": "linkedin",
+      "label": "LinkedIn",
+      "href": "https://www.linkedin.com/in/jamesackahblay"
+    },
+    {
+      "id": "medium",
+      "label": "Medium",
+      "href": "https://medium.com/@jamesblay80"
+    },
+    {
+      "id": "github",
+      "label": "GitHub",
+      "href": "https://github.com/JamesAckah"
+    },
+    {
+      "id": "grc",
+      "label": "GRC portfolio",
+      "href": "https://github.com/blinksitsolution-web/CyberSecurity"
+    },
+    {
+      "id": "twitter",
+      "label": "Twitter",
+      "href": "https://twitter.com/jamesackahblay"
+    }
+  ]
+}

@@ -1,0 +1,212 @@
+[
+  {
+    "id": "ha-iac",
+    "title": "AWS Secure, Highly Available Infrastructure Design",
+    "role": "Cloud security & infrastructure project",
+    "description": "Designed and implemented a secure, highly available, and monitored infrastructure on AWS, focusing on ECS, ALB, and RDS, with infrastructure as code in Terraform. Security controls include IAM roles, VPC design, data encryption, and CloudTrail logging.",
+    "tech": [
+      "AWS ECS Fargate",
+      "ALB",
+      "RDS Multi-AZ",
+      "Auto Scaling",
+      "IAM",
+      "VPC",
+      "Security Groups",
+      "S3",
+      "CloudWatch",
+      "CloudTrail",
+      "Terraform",
+      "GitHub Actions",
+      "OpenSearch/ELK Stack"
+    ],
+    "liveLink": null,
+    "githubLink": "https://github.com/JamesAckah/High-Availability-IaC-Project",
+    "achievements": [
+      "Designed and deployed a highly available web application infrastructure on ECS Fargate across multiple Availability Zones.",
+      "Implemented robust security measures following AWS best practices, including IAM roles, VPC design, and data encryption.",
+      "Established comprehensive logging and monitoring using CloudWatch, CloudTrail, and a centralized logging solution.",
+      "Automated infrastructure provisioning and management using Terraform with an S3 backend for state locking."
+    ],
+    "challenge": "Integrating multiple AWS services and third-party tools (Terraform, GitHub Actions, OpenSearch/ELK) to create a cohesive, secure, highly available, and monitored infrastructure.",
+    "solution": "Developed detailed architecture diagrams, step-by-step deployment guides, and comprehensive Infrastructure as Code using Terraform to ensure a robust and automated solution.",
+    "caseStudy": null
+  },
+  {
+    "id": "serverless-contact",
+    "title": "Serverless Contact Form with Terraform and GitHub Actions",
+    "role": "Cloud infrastructure project",
+    "description": "Implemented a fully automated serverless contact form using AWS Lambda, API Gateway, and SES, with infrastructure as code using Terraform and continuous deployment through GitHub Actions. Email handling is done through SES rather than an open server.",
+    "tech": [
+      "AWS Lambda",
+      "API Gateway",
+      "SES",
+      "Terraform",
+      "GitHub Actions",
+      "Node.js"
+    ],
+    "liveLink": null,
+    "githubLink": "https://github.com/JamesAckah/DevOpsProjects/tree/main/DEVOPS-PROJECT-10",
+    "achievements": [
+      "Automated infrastructure provisioning using Terraform",
+      "Implemented continuous deployment with GitHub Actions",
+      "Set up secure email handling with AWS SES",
+      "Created serverless architecture reducing operational overhead"
+    ],
+    "challenge": "Creating a secure and scalable contact form solution that requires minimal maintenance and zero server management.",
+    "solution": "Implemented a serverless architecture using AWS Lambda and API Gateway, with infrastructure as code for easy replication and maintenance.",
+    "caseStudy": null
+  },
+  {
+    "id": "amplify-cognito",
+    "title": "Authentication & Deployment with AWS Amplify & Cognito",
+    "role": "Application security project",
+    "description": "Implemented secure user authentication for web applications using AWS Amplify and Amazon Cognito, providing scalable authentication management and streamlined deployment processes.",
+    "tech": [
+      "AWS Amplify",
+      "Amazon Cognito",
+      "S3",
+      "CloudShell",
+      "IAM",
+      "OAuth"
+    ],
+    "liveLink": null,
+    "githubLink": "https://github.com/JamesAckah/DevOpsProjects/blob/main/DEVOPS-PROJECT-07",
+    "achievements": [
+      "Implemented secure user authentication with Cognito",
+      "Set up automated deployment pipeline with Amplify"
+    ],
+    "challenge": "Creating a secure and scalable authentication system that supports multiple protocols while maintaining ease of use.",
+    "solution": "Leveraged AWS Amplify for deployment and Amazon Cognito for authentication, implementing best practices for security and user management.",
+    "caseStudy": null
+  },
+  {
+    "id": "codedeploy-wordpress",
+    "title": "Deploying a WordPress Application Using AWS CodeDeploy",
+    "role": "Cloud deployment project",
+    "description": "Implemented a fully automated deployment pipeline for a WordPress application using AWS CodeDeploy, with IAM roles and security groups around the deployment path.",
+    "tech": [
+      "AWS CodeDeploy",
+      "EC2",
+      "S3",
+      "IAM",
+      "CloudShell",
+      "WordPress"
+    ],
+    "liveLink": "http://ec2-34-239-115-14.compute-1.amazonaws.com/WordPress",
+    "githubLink": "https://github.com/JamesAckah/DevOpsProjects/blob/main/DEVOPS-PROJECT-08",
+    "achievements": [
+      "Implemented automated deployment pipeline reducing deployment time by 80%",
+      "Achieved zero-downtime deployments using CodeDeploy's deployment strategies",
+      "Set up automated rollback mechanisms for failed deployments",
+      "Implemented security best practices with IAM roles and security groups"
+    ],
+    "challenge": "Setting up a robust deployment pipeline that ensures zero-downtime deployments while maintaining security and scalability.",
+    "solution": "Implemented AWS CodeDeploy with custom deployment scripts, automated testing, and rollback mechanisms, while following AWS best practices for security and scalability.",
+    "caseStudy": null
+  },
+  {
+    "id": "java-tomcat",
+    "title": "Deploying Java Web Applications on Tomcat using Maven and AWS Infrastructure",
+    "role": "Cloud deployment project",
+    "description": "Designed and implemented a deployment solution for Java web applications using Maven, Tomcat, and AWS, with a VPC and security groups around the hosts.",
+    "tech": [
+      "AWS",
+      "EC2",
+      "Maven",
+      "Tomcat",
+      "Java",
+      "VPC",
+      "Security Groups"
+    ],
+    "liveLink": "http://ec2-34-239-115-14.compute-1.amazonaws.com:8080",
+    "githubLink": "https://github.com/JamesAckah/DevOpsProjects/tree/main/DEVOPS-PROJECT-11",
+    "achievements": [
+      "Set up automated build and deployment pipeline using Maven",
+      "Configured high-availability Tomcat server on AWS EC2",
+      "Implemented secure VPC architecture with proper security groups",
+      "Automated deployment process reducing manual intervention by 90%"
+    ],
+    "challenge": "Creating a secure and scalable infrastructure for Java web applications while ensuring automated deployments and high availability.",
+    "solution": "Implemented a custom VPC architecture with proper security groups, automated Maven builds, and Tomcat server configuration with deployment automation scripts.",
+    "caseStudy": null
+  },
+  {
+    "id": "exlearn-cicd",
+    "title": "CI/CD Pipeline & AWS Deployment",
+    "role": "DevOps Intern @ ExLearn Technologies (Remote)",
+    "description": "During the Oct–Dec 2024 internship, built automated pipelines using GitHub Actions and Jenkins, managed EC2 instances, and used Terraform to provision infrastructure on AWS.",
+    "tech": [
+      "AWS",
+      "Jenkins",
+      "GitHub Actions",
+      "Terraform",
+      "Python"
+    ],
+    "liveLink": null,
+    "githubLink": null,
+    "achievements": [
+      "Reduced deployment time by 75% through automation",
+      "Created infrastructure as code templates now used across the organization",
+      "Implemented monitoring that identified and prevented 3 major outages",
+      "Documented entire DevOps process for future team members"
+    ],
+    "challenge": "Learning multiple new technologies simultaneously while delivering business value as an intern.",
+    "solution": "Created a structured learning plan focused on immediate project needs, paired with experienced team members, and built incrementally.",
+    "caseStudy": null
+  },
+  {
+    "id": "dalijay",
+    "title": "Website Deployment for Dalijay Tech Hub",
+    "role": "Web and cloud deployment",
+    "description": "Deployed a WordPress site hosted on AWS EC2. Configured Route 53, enabled SSL, and handled domain integration. Ensured uptime, performance, and backups.",
+    "tech": [
+      "WordPress",
+      "EC2",
+      "Route 53",
+      "MariaDB",
+      "SSL"
+    ],
+    "liveLink": "https://dalijaytechhub.online",
+    "githubLink": null,
+    "achievements": [
+      "Achieved 99.9% uptime since deployment",
+      "Implemented CDN that improved page load times by 40%",
+      "Set up automated backups that saved site data after accidental deletion",
+      "Optimized site performance resulting in improved SEO rankings"
+    ],
+    "challenge": "Creating a high-performance WordPress site that could handle traffic spikes while keeping costs low.",
+    "solution": "Implemented caching, CDN integration, and an optimized EC2 instance with auto-scaling capabilities.",
+    "caseStudy": null
+  },
+  {
+    "id": "ha-dr",
+    "title": "High Availability Disaster Recovery on AWS",
+    "role": "Cloud resilience project",
+    "description": "Designed and implemented a high availability and disaster recovery solution on AWS, using multi-region serverless services, backups, and failover so the stated recovery objectives could be met.",
+    "tech": [
+      "AWS",
+      "Serverless",
+      "S3",
+      "Route 53",
+      "Lambda",
+      "CloudFront"
+    ],
+    "liveLink": "https://primary-frontend-ndwmlyec.s3.us-east-1.amazonaws.com/index.html",
+    "githubLink": "https://github.com/JamesAckah/High_Availability_Serverless_App",
+    "achievements": [
+      "Met 99.99% uptime target for a critical e-commerce platform",
+      "Achieved 15 minutes Recovery Time Objective (RTO)",
+      "Achieved 5 minutes Recovery Point Objective (RPO)"
+    ],
+    "challenge": "Meeting stringent uptime and recovery objectives for a critical e-commerce platform with zero downtime tolerance.",
+    "solution": "Implemented a multi-region architecture leveraging AWS serverless services (S3, Route 53, Lambda, CloudFront, Dynamodb), automated backups, and defined failover procedures.",
+    "caseStudy": {
+      "title": "Case Study: Acme Corporation's High Availability Needs",
+      "requirements": [
+        "Uptime Target: 99.99%",
+        "Recovery Time Objective (RTO): 15 minutes",
+        "Recovery Point Objective (RPO): 5 minutes"
+      ]
+    }
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "communicator",
+    "title": "Strong Communicator",
+    "description": "Excellent at explaining technical concepts to non-technical stakeholders and collaborating with team members.",
+    "icon": "message"
+  },
+  {
+    "id": "solver",
+    "title": "Problem Solver",
+    "description": "Quick to identify issues and implement effective solutions with a methodical approach.",
+    "icon": "brain"
+  },
+  {
+    "id": "detail",
+    "title": "Detail-Oriented",
+    "description": "Meticulous attention to detail with a focus on security, reliability, and best practices.",
+    "icon": "search"
+  },
+  {
+    "id": "adaptable",
+    "title": "Adaptable",
+    "description": "Comfortable working in diverse environments, both on-site and remote, with the ability to quickly learn new technologies.",
+    "icon": "shuffle"
+  }
+]

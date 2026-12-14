@@ -1,40 +1,16 @@
 "use client"
-import { useState, useEffect } from "react"
-import { Card, CardContent, CardFooter } from "@/components/ui/card"
-import { QuoteIcon } from "lucide-react"
-import { cn } from "@/lib/utils"
 
-export default function Testimonials() {
+import { useEffect, useState } from "react"
+import { QuoteIcon } from "lucide-react"
+import { Card, CardContent, CardFooter } from "@/components/ui/card"
+import { cn } from "@/lib/utils"
+import type { SiteContent } from "@/lib/content/schema"
+
+export default function Testimonials({ testimonials }: { testimonials: SiteContent["testimonials"] }) {
   const [activeIndex, setActiveIndex] = useState(0)
 
-  const testimonials = [
-    {
-      quote:
-        "James quickly resolved our network issues and implemented a backup solution that saved our critical data when we experienced hardware failure. His proactive approach to IT support is exactly what we needed.",
-      author: "Sarah Mensah",
-      role: "Principal, Accra Junior High School",
-    },
-    {
-      quote:
-        "During his internship, James showed remarkable initiative in learning new technologies and implementing them in our projects. His CI/CD pipeline improvements reduced our deployment times dramatically.",
-      author: "David Osei",
-      role: "CTO, ExLearn Technologies",
-    },
-    {
-      quote:
-        "Working with James on our web infrastructure was a great experience. He not only deployed our website efficiently but also taught us how to maintain it and improved its performance significantly.",
-      author: "Grace Addo",
-      role: "Founder, Dalijay Tech Hub",
-    },
-    {
-      quote:
-        "James's technical articles have been an invaluable resource for our junior IT staff. He explains complex DevOps concepts in a way that's easy to understand and implement.",
-      author: "Michael Nkrumah",
-      role: "IT Manager, GhanaWeb Solutions",
-    },
-  ]
-
   useEffect(() => {
+    if (testimonials.length === 0) return
     const interval = setInterval(() => {
       setActiveIndex((current) => (current + 1) % testimonials.length)
     }, 5000)
@@ -52,7 +28,7 @@ export default function Testimonials() {
         <div className="relative mt-8 h-[350px] sm:h-[250px]">
           {testimonials.map((testimonial, index) => (
             <div
-              key={index}
+              key={testimonial.id}
               className={cn(
                 "absolute w-full transition-all duration-500 ease-in-out",
                 index === activeIndex
@@ -79,13 +55,11 @@ export default function Testimonials() {
         </div>
 
         <div className="flex justify-center gap-2 mt-4">
-          {testimonials.map((_, index) => (
+          {testimonials.map((testimonial, index) => (
             <button
-              key={index}
+              key={testimonial.id}
               onClick={() => setActiveIndex(index)}
-              className={`w-3 h-3 rounded-full transition-all ${
-                index === activeIndex ? "bg-primary" : "bg-primary/20"
-              }`}
+              className={`w-3 h-3 rounded-full transition-all ${index === activeIndex ? "bg-primary" : "bg-primary/20"}`}
               aria-label={`Go to testimonial ${index + 1}`}
             />
           ))}

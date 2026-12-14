@@ -1,0 +1,49 @@
+[
+  {
+    "id": "amplify-cognito",
+    "title": "Empowering Authentication & Deployment with AWS Amplify & Cognito",
+    "description": "Learn how to implement secure user authentication using AWS Amplify and Amazon Cognito for your web applications.",
+    "date": "June 25, 2024",
+    "readTime": "10 min read",
+    "tags": [
+      "AWS",
+      "Amplify",
+      "Cognito",
+      "Authentication",
+      "DevOps",
+      "Security"
+    ],
+    "url": "https://medium.com/@jamesblay80/empowering-authentication-deployment-with-aws-amplify-cognito-bd5b5c41ffbb"
+  },
+  {
+    "id": "sns-alert",
+    "title": "How to create an SNS alert",
+    "description": "A step-by-step guide on setting up Amazon SNS for creating alerts and notifications.",
+    "date": "June 20, 2024",
+    "readTime": "7 min read",
+    "tags": [
+      "AWS",
+      "SNS",
+      "Monitoring",
+      "Alerting",
+      "Cloud"
+    ],
+    "url": "https://medium.com/@jamesblay80/how-to-create-an-sns-alert-2fbbe427a2d2"
+  },
+  {
+    "id": "ec2-s3-backup",
+    "title": "How to automate backup from EC2 to S3 bucket",
+    "description": "Learn how to automate the process of backing up your EC2 instances to an S3 bucket for disaster recovery.",
+    "date": "June 15, 2024",
+    "readTime": "12 min read",
+    "tags": [
+      "AWS",
+      "EC2",
+      "S3",
+      "Backup",
+      "Automation",
+      "Disaster Recovery"
+    ],
+    "url": "https://medium.com/@jamesblay80/how-to-automate-backup-from-ec2-to-s3-bucket-6d86edd27b30"
+  }
+]

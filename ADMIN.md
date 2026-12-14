@@ -34,6 +34,18 @@ The session cookie is `httpOnly`. The password, session secret, and GitHub token
 - Build command: `pnpm run build`.
 - Do not set a custom output directory.
 
+## Insights
+
+`/admin` opens on an overview of real activity. It does not show sample numbers.
+
+- **Visits** are page views of the public site. Admin pages are not counted, and known bots are ignored.
+- **Unique visitors** are people with a first-party cookie. The raw IP address is not stored.
+- **CV downloads** count clicks on Print CV.
+- **Locations** use the country and city Vercel attaches to the request. Locally this stays "Unknown" unless those headers are present. A browser sending Do Not Track is stored as Private.
+- Ranges are 7, 30, and 90 days, compared with the previous period.
+
+On your own machine the counts are saved in `data/analytics.json`, which is not committed. On Vercel the filesystem does not keep that file. Add a Redis store and set `KV_REST_API_URL` and `KV_REST_API_TOKEN` (Vercel fills these in when you connect KV or Upstash) so the numbers survive the next deployment.
+
 ## Day to day
 
 1. Open `/admin/login` and enter `ADMIN_PASSWORD`.

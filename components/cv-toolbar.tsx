@@ -13,7 +13,19 @@ export default function CvToolbar() {
           Back to Portfolio
         </Link>
       </Button>
-      <Button onClick={() => window.print()}>Print CV</Button>
+      <Button
+        onClick={() => {
+          void fetch("/api/analytics", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ type: "cv_download", path: "/cv", referrer: document.referrer }),
+            keepalive: true,
+          })
+          window.print()
+        }}
+      >
+        Print CV
+      </Button>
     </div>
   )
 }

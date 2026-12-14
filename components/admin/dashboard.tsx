@@ -1,7 +1,8 @@
 "use client"
 
-import { useEffect, useMemo, useState, type ReactNode } from "react"
+import { useCallback, useEffect, useMemo, useState, type ReactNode } from "react"
 import { useRouter } from "next/navigation"
+import Overview from "@/components/admin/overview"
 import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
 import { Textarea } from "@/components/ui/textarea"
@@ -10,6 +11,7 @@ import { GITHUB_MAX_BYTES, REQUEST_WARN_BYTES, mediaWarning } from "@/lib/media"
 
 type Field = { key: string; label: string; type: "text" | "textarea" | "lines" | "select"; options?: string[] }
 type SectionId =
+  | "overview"
   | "seo"
   | "hero"
   | "about"
@@ -54,7 +56,7 @@ export default function AdminDashboard() {
   const router = useRouter()
   const [content, setContent] = useState<SiteContent | null>(null)
   const [source, setSource] = useState("")
-  const [section, setSection] = useState<SectionId>("seo")
+  const [section, setSection] = useState<SectionId>("overview")
   const [status, setStatus] = useState("")
   const [error, setError] = useState("")
   const [warnings, setWarnings] = useState<string[]>([])
@@ -118,63 +120,106 @@ export default function AdminDashboard() {
     setFiles([])
   }
 
+  const goToLogin = useCallback(() => {
+    router.push("/admin/login")
+  }, [router])
+
   async function logout() {
     await fetch("/api/admin/logout", { method: "POST" })
     router.push("/admin/login")
     router.refresh()
   }
 
-  const sectionLabel = SECTIONS.find((item) => item.id === section)?.label
+  const sectionLabel = section === "overview" ? "Overview" : SECTIONS.find((item) => item.id === section)?.label
+  const editing = section !== "overview"
 
   return (
-    <div className="mx-auto flex min-h-screen max-w-6xl flex-col gap-6 px-4 py-6 md:flex-row">
-      <aside className="md:w-56 md:shrink-0">
-        <div className="mb-4">
-          <p className="text-lg font-semibold">Content admin</p>
-          <p className="text-xs text-muted-foreground">{source === "github" ? "Editing the GitHub branch" : "Editing local files"}</p>
+    <div className="min-h-screen bg-[#090909] text-zinc-100 md:grid md:grid-cols-[240px_minmax(0,1fr)]">
+      <aside className="border-b border-white/10 bg-[#0c0c0c] md:sticky md:top-0 md:flex md:h-screen md:flex-col md:border-b-0 md:border-r">
+        <div className="px-5 py-5">
+          <p className="text-[11px] font-medium uppercase tracking-[0.18em] text-zinc-500">Portfolio</p>
+          <p className="mt-1 text-[15px] font-semibold tracking-tight">James Ackah-Blay</p>
         </div>
-        <label className="mb-3 block text-sm md:hidden">
-          Section
-          <select className="mt-1 w-full rounded-md border bg-background px-3 py-2" value={section} onChange={(event) => setSection(event.target.value as SectionId)}>
-            {SECTIONS.map((item) => (
-              <option key={item.id} value={item.id}>{item.label}</option>
-            ))}
-          </select>
-        </label>
-        <nav className="hidden space-y-1 md:block">
-          {SECTIONS.map((item) => (
-            <button
-              key={item.id}
-              className={`block w-full rounded-md px-3 py-2 text-left text-sm ${section === item.id ? "bg-primary text-primary-foreground" : "hover:bg-muted"}`}
-              onClick={() => setSection(item.id)}
-            >
-              {item.label}
-            </button>
+        <div className="flex gap-2 overflow-x-auto px-3 pb-3 md:block md:space-y-1 md:overflow-visible md:px-3 md:pb-2">
+          <SideLink active={section === "overview"} onClick={() => setSection("overview")}>Overview</SideLink>
+          <SideLink active={section === "media"} onClick={() => setSection("media")}>Media</SideLink>
+          <button type="button" onClick={logout} className="rounded-md px-3 py-2 text-sm text-zinc-400 hover:bg-white/5 hover:text-white md:hidden">
+            Sign out
+          </button>
+        </div>
+        <p className="hidden px-6 pb-2 pt-4 text-[11px] font-medium uppercase tracking-[0.16em] text-zinc-500 md:block">Content</p>
+        <nav className="hidden flex-1 space-y-0.5 overflow-y-auto px-3 md:block">
+          {SECTIONS.filter((item) => item.id !== "media").map((item) => (
+            <SideLink key={item.id} active={section === item.id} onClick={() => setSection(item.id)}>{item.label}</SideLink>
           ))}
         </nav>
+        <div className="mt-auto hidden border-t border-white/10 p-3 md:block">
+          <button type="button" onClick={logout} className="w-full rounded-md px-3 py-2 text-left text-sm text-zinc-400 hover:bg-white/5 hover:text-white">
+            Sign out
+          </button>
+          <p className="px-3 pt-2 text-[11px] text-zinc-600">{source === "github" ? "Publishes to GitHub" : "Saving on this machine"}</p>
+        </div>
       </aside>
 
-      <main className="min-w-0 flex-1 space-y-4">
-        <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
-          <h1 className="text-2xl font-semibold">{sectionLabel}</h1>
-          <div className="flex gap-2">
-            <Button variant="outline" onClick={logout}>Log out</Button>
-            <Button onClick={() => save(false)} disabled={pending || !content}>{pending ? "Saving..." : "Save"}</Button>
-          </div>
+      <div className="min-w-0 px-4 py-6 sm:px-8">
+        <div className="mx-auto max-w-5xl space-y-5">
+          {editing && (
+            <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+              <div>
+                <h1 className="text-2xl font-semibold tracking-tight">{sectionLabel}</h1>
+                <p className="mt-1 text-sm text-zinc-500">Changes go live about a minute after you save.</p>
+              </div>
+              <Button onClick={() => save(false)} disabled={pending || !content} className="shrink-0">
+                {pending ? "Saving..." : "Save changes"}
+              </Button>
+            </div>
+          )}
+
+          <label className="block text-sm md:hidden">
+            <span className="text-zinc-400">Section</span>
+            <select
+              className="mt-1 w-full rounded-lg border border-white/10 bg-[#111] px-3 py-2"
+              value={section}
+              onChange={(event) => setSection(event.target.value as SectionId)}
+            >
+              <option value="overview">Overview</option>
+              {SECTIONS.map((item) => (
+                <option key={item.id} value={item.id}>{item.label}</option>
+              ))}
+            </select>
+          </label>
+
+          {status && <p className="rounded-lg border border-emerald-500/30 bg-emerald-500/10 px-3 py-2 text-sm">{status}</p>}
+          {error && <p className="rounded-lg border border-red-500/30 bg-red-500/10 px-3 py-2 text-sm">{error}</p>}
+          {warnings.length > 0 && (
+            <div className="rounded-lg border border-amber-500/30 bg-amber-500/10 px-3 py-2 text-sm">
+              {warnings.map((warning) => <p key={warning}>{warning}</p>)}
+              <Button className="mt-3" variant="outline" onClick={() => save(true)} disabled={pending}>Save anyway</Button>
+            </div>
+          )}
+
+          {section === "overview" ? (
+            <Overview onUnauthorized={goToLogin} />
+          ) : !content ? (
+            <p className="text-sm text-zinc-500">Loading content…</p>
+          ) : (
+            <SectionEditor section={section} content={content} setContent={setContent} files={files} setFiles={setFiles} />
+          )}
         </div>
-
-        {status && <p className="rounded-md border border-green-700/40 bg-green-950/40 px-3 py-2 text-sm">{status}</p>}
-        {error && <p className="rounded-md border border-red-700/40 bg-red-950/40 px-3 py-2 text-sm">{error}</p>}
-        {warnings.length > 0 && (
-          <div className="rounded-md border border-amber-600/50 bg-amber-950/40 px-3 py-2 text-sm">
-            {warnings.map((warning) => <p key={warning}>{warning}</p>)}
-            <Button className="mt-3" variant="outline" onClick={() => save(true)} disabled={pending}>Save anyway</Button>
-          </div>
-        )}
-
-        {!content ? <p>Loading content…</p> : <SectionEditor section={section} content={content} setContent={setContent} files={files} setFiles={setFiles} />}
-      </main>
+      </div>
     </div>
+  )
+}
+
+function SideLink({ active, onClick, children }: { active: boolean; onClick: () => void; children: ReactNode }) {
+  return (
+    <button
+      type="button"
+      onClick={onClick}
+      className={`block shrink-0 rounded-md px-3 py-2 text-left text-sm ${active ? "bg-white text-black" : "text-zinc-400 hover:bg-white/5 hover:text-white"}`}
+    >
+      {children}
+    </button>
   )
 }
 
@@ -263,7 +308,7 @@ function SectionEditor({
 
 function ObjectEditor<T extends Record<string, unknown>>({ value, fields, onChange }: { value: T; fields: Field[]; onChange: (value: T) => void }) {
   return (
-    <div className="space-y-4 rounded-lg border p-4">
+    <div className="space-y-4 rounded-xl border border-white/10 bg-[#111] p-5">
       {fields.map((field) => (
         <FieldInput key={field.key} field={field} value={value[field.key]} onChange={(next) => onChange({ ...value, [field.key]: next })} />
       ))}
@@ -298,7 +343,7 @@ function CollectionEditor<T extends Record<string, any>>({
   return (
     <div className="space-y-4">
       {items.map((item, index) => (
-        <article key={item.id || index} className="space-y-3 rounded-lg border p-4">
+        <article key={item.id || index} className="space-y-3 rounded-xl border border-white/10 bg-[#111] p-5">
           <div className="flex flex-wrap items-center justify-between gap-2">
             <p className="font-medium">{title ? title(item) : `Item ${index + 1}`}</p>
             <div className="flex gap-2">
@@ -387,8 +432,8 @@ function MediaEditor({ files, setFiles }: { files: PendingFile[]; setFiles: (fil
   const note = useMemo(() => "Replacing a file uses its existing path, for example public/profile4.png. Saving commits it with the content changes.", [])
 
   return (
-    <div className="space-y-4 rounded-lg border p-4">
-      <p className="text-sm text-muted-foreground">{note}</p>
+    <div className="space-y-4 rounded-xl border border-white/10 bg-[#111] p-5">
+      <p className="text-sm text-zinc-400">{note}</p>
       <TextField label="Repository path" value={pathValue} onChange={setPathValue} />
       <Input
         type="file"

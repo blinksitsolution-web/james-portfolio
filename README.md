@@ -2,7 +2,7 @@
 
 Personal site for James Ackah-Blay, a GRC analyst working in information security, IT risk, and compliance, with hands-on AWS cloud and infrastructure experience. Based in Ghana and open to remote work and relocation.
 
-The public pages read structured copy from `content/*.json`. An `/admin` dashboard edits that copy and can commit it back to `main`, which triggers a Vercel redeploy.
+The public pages read structured copy from `content/*.json`. `/admin` opens on an overview of real visits, CV downloads, and visitor locations, and the same screen edits the copy and can commit it back to `main`, which triggers a Vercel redeploy.
 
 ## Stack
 

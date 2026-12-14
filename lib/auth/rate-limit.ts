@@ -26,3 +26,10 @@ export function clearRateLimit(key: string) {
 export function resetRateLimits() {
   buckets.clear()
 }
+
+export function hitRateLimit(key: string, limit = 60, windowMs = 10 * 60 * 1000, now = Date.now()) {
+  const gate = checkRateLimit(key, limit, windowMs, now)
+  if (!gate.allowed) return gate
+  recordFailure(key)
+  return { ...gate, remaining: Math.max(0, gate.remaining - 1) }
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "id": "kolonos",
+    "role": "System Administrator",
+    "organization": "Kolonos BV",
+    "start": "Mar 2022",
+    "end": "Present",
+    "location": "",
+    "summary": "System Administrator since March 2022, with 4+ years in IT infrastructure.",
+    "highlights": []
+  },
+  {
+    "id": "yesyoucan",
+    "role": "Cybersecurity Intern (Remote)",
+    "organization": "YesYouCan Cyber Secure",
+    "start": "Feb 2026",
+    "end": "Jul 2026",
+    "location": "Remote",
+    "summary": "Remote cybersecurity internship covering benchmark assessment, risk documentation, and cloud security monitoring.",
+    "highlights": [
+      "CIS Windows 11 benchmark assessment and risk register",
+      "5x5 risk methodology",
+      "Nmap enumeration",
+      "AWS CloudTrail analysis with SNS alerting",
+      "Jenkins with OWASP Dependency-Check"
+    ]
+  },
+  {
+    "id": "charlotte-2025",
+    "role": "Instructor (Voluntary)",
+    "organization": "Charlotte Dolphyne Technical Institute",
+    "start": "Apr 2025",
+    "end": "Present",
+    "location": "",
+    "summary": "Voluntary instructor.",
+    "highlights": []
+  },
+  {
+    "id": "exlearn",
+    "role": "DevOps Intern (Remote)",
+    "organization": "ExLearn Technologies",
+    "start": "Oct 2024",
+    "end": "Dec 2024",
+    "location": "Remote",
+    "summary": "Remote DevOps internship covering GitHub Actions CI/CD, Terraform on AWS, and Linux administration.",
+    "highlights": [
+      "GitHub Actions CI/CD",
+      "Terraform on AWS",
+      "Linux administration"
+    ]
+  },
+  {
+    "id": "charlotte-2023",
+    "role": "Instructor (Voluntary)",
+    "organization": "Charlotte Dolphyne Technical Institute",
+    "start": "Apr 2023",
+    "end": "Sep 2023",
+    "location": "",
+    "summary": "Voluntary instructor.",
+    "highlights": []
+  }
+]

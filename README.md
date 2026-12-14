@@ -1,30 +1,55 @@
-# It support specialist
+# James Ackah-Blay — portfolio
 
-*Automatically synced with your [v0.dev](https://v0.dev) deployments*
+Personal site for James Ackah-Blay, a GRC analyst working in information security, IT risk, and compliance, with hands-on AWS cloud and infrastructure experience. Based in Ghana and open to remote work and relocation.
 
-[![Deployed on Vercel](https://img.shields.io/badge/Deployed%20on-Vercel-black?style=for-the-badge&logo=vercel)](https://vercel.com/dalijaytechhubs-projects/v0-it-support-specialist)
-[![Built with v0](https://img.shields.io/badge/Built%20with-v0.dev-black?style=for-the-badge)](https://v0.dev/chat/projects/9Oul7eH9yJN)
+The public pages read structured copy from `content/*.json`. An `/admin` dashboard edits that copy and can commit it back to `main`, which triggers a Vercel redeploy.
 
-## Overview
+## Stack
 
-This repository will stay in sync with your deployed chats on [v0.dev](https://v0.dev).
-Any changes you make to your deployed app will be automatically pushed to this repository from [v0.dev](https://v0.dev).
+- Next.js 15 (App Router) and React 19
+- TypeScript
+- Tailwind CSS
+- Zod for the content schema
+
+## Local development
+
+```bash
+pnpm install
+cp .env.example .env.local
+pnpm dev
+```
+
+Fill in `ADMIN_PASSWORD` and `ADMIN_SESSION_SECRET` in `.env.local` before using `/admin`. Without `GITHUB_TOKEN`, saves write the JSON files on disk so you can review them locally. Set `GITHUB_TOKEN`, `GITHUB_REPO`, and `GITHUB_BRANCH` when you want saves to commit to GitHub.
+
+```bash
+pnpm test
+pnpm typecheck
+pnpm lint
+pnpm build
+```
 
 ## Deployment
 
-Your project is live at:
+The repo is set up for Vercel’s Next.js preset. `vercel.json` sets the install and build commands to pnpm. No custom output directory is required.
 
-**[https://vercel.com/dalijaytechhubs-projects/v0-it-support-specialist](https://vercel.com/dalijaytechhubs-projects/v0-it-support-specialist)**
+Import the GitHub repository in Vercel, leave the framework as Next.js, and add the environment variables from `.env.example`. Production saves need the GitHub token. After a save, the live site updates about a minute later, once Vercel finishes the new deployment.
 
-## Build your app
+Day-to-day editing is described in [ADMIN.md](./ADMIN.md).
 
-Continue building your app on:
+## Content
 
-**[https://v0.dev/chat/projects/9Oul7eH9yJN](https://v0.dev/chat/projects/9Oul7eH9yJN)**
+Editable sections live in `content/`:
 
-## How It Works
+| File | What it drives |
+| --- | --- |
+| `site.json` | SEO, hero, about, elevator pitch, contact, footer, navigation, social links |
+| `experience.json` | Roles |
+| `education.json` | Degrees, diploma, and training |
+| `certifications.json` | Active, expired, and training credentials |
+| `skills.json` | Categories and proficiency |
+| `projects.json` | Cloud and infrastructure projects |
+| `testimonials.json` | Quotes |
+| `articles.json` | Medium posts |
+| `qualities.json` | Professional qualities |
 
-1. Create and modify your project using [v0.dev](https://v0.dev)
-2. Deploy your chats from the v0 interface
-3. Changes are automatically pushed to this repository
-4. Vercel deploys the latest version from this repository
+The printable CV at `/cv` is generated from the same files. It does not include a phone number.

@@ -1,26 +1,24 @@
-import type React from "react"
 import type { Metadata } from "next"
+import type { ReactNode } from "react"
 import { Inter } from "next/font/google"
 import "./globals.css"
 import { ThemeProvider } from "@/components/theme-provider"
+import { loadContent } from "@/lib/content/load"
 
-// Load Inter font with a subset to avoid loading issues
 const inter = Inter({
   subsets: ["latin"],
   display: "swap",
 })
 
-export const metadata: Metadata = {
-  title: "James Ackah-Blay | IT Support Specialist & DevOps Engineer",
-  description: "Portfolio of James Ackah-Blay, IT Support Specialist and DevOps Engineer",
-    generator: 'v0.dev'
+export function generateMetadata(): Metadata {
+  const { site } = loadContent()
+  return {
+    title: site.seo.title,
+    description: site.seo.description,
+  }
 }
 
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode
-}>) {
+export default function RootLayout({ children }: Readonly<{ children: ReactNode }>) {
   return (
     <html lang="en" suppressHydrationWarning className="dark">
       <body className={inter.className}>

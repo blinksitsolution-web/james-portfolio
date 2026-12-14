@@ -1,0 +1,34 @@
+[
+  {
+    "id": "yesyoucan-grc",
+    "title": "YesYouCan CyberSecure GRC & IT Audit programme",
+    "organization": "YesYouCan CyberSecure",
+    "period": "July 2026 cohort, completing Dec 2026",
+    "detail": "GRC and IT audit training.",
+    "kind": "training"
+  },
+  {
+    "id": "maxim-nyansa",
+    "title": "Maxim Nyansa Cybersecurity Bootcamp",
+    "organization": "Maxim Nyansa",
+    "period": "Oct 2026 – Dec 2026, in progress",
+    "detail": "Cybersecurity bootcamp, in progress.",
+    "kind": "training"
+  },
+  {
+    "id": "bsc-it",
+    "title": "BSc Information Technology",
+    "organization": "Ghana Communication Technology University",
+    "period": "2019–2023",
+    "detail": "Second Class Upper.",
+    "kind": "degree"
+  },
+  {
+    "id": "icm-diploma",
+    "title": "Advanced Diploma in Accounting and Finance",
+    "organization": "Institute of Commercial Management (ICM), UK",
+    "period": "2008–2012",
+    "detail": "",
+    "kind": "diploma"
+  }
+]

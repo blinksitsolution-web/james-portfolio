@@ -1,0 +1,105 @@
+{
+  "heading": "Technical Skills, Certifications & Qualities",
+  "categories": [
+    {
+      "id": "grc",
+      "category": "Governance, Risk & Compliance",
+      "skills": "ISO 27001, SOC 2, NIST CSF 2.0, NIST SP 800-30, Ghana Data Protection Act (Act 843), PCI DSS",
+      "icon": "shield"
+    },
+    {
+      "id": "assurance",
+      "category": "Risk & Control Testing",
+      "skills": "Risk registers, ITGC testing, vendor risk, CIS Benchmarks",
+      "icon": "scale"
+    },
+    {
+      "id": "cloud",
+      "category": "Cloud & Infrastructure",
+      "skills": "AWS, Terraform, Docker, Linux, Windows Server",
+      "icon": "cloud"
+    },
+    {
+      "id": "automation",
+      "category": "Automation",
+      "skills": "Python, Bash, GitHub Actions",
+      "icon": "terminal"
+    },
+    {
+      "id": "os",
+      "category": "Operating Systems",
+      "skills": "Linux (Ubuntu, Amazon Linux), Windows, Mac OS",
+      "icon": "server"
+    },
+    {
+      "id": "monitoring",
+      "category": "Monitoring & Logging",
+      "skills": "CloudWatch, AWS CloudTrail, SNS alerting",
+      "icon": "activity"
+    },
+    {
+      "id": "support",
+      "category": "IT Support Tools",
+      "skills": "Microsoft 365, AnyDesk, TeamViewer, VPN, DNS, DHCP",
+      "icon": "headphones"
+    },
+    {
+      "id": "cicd",
+      "category": "Version Control & CI/CD",
+      "skills": "Git, GitHub, Jenkins, GitHub Actions",
+      "icon": "git-branch"
+    }
+  ],
+  "levels": [
+    {
+      "id": "linux",
+      "name": "Linux Administration",
+      "level": 85
+    },
+    {
+      "id": "aws",
+      "name": "AWS Cloud Services",
+      "level": 80
+    },
+    {
+      "id": "windows",
+      "name": "Windows Server",
+      "level": 75
+    },
+    {
+      "id": "jenkins",
+      "name": "Jenkins & CI/CD",
+      "level": 70
+    },
+    {
+      "id": "terraform",
+      "name": "Terraform",
+      "level": 65
+    },
+    {
+      "id": "python",
+      "name": "Python Scripting",
+      "level": 60
+    },
+    {
+      "id": "bash",
+      "name": "Bash Scripting",
+      "level": 85
+    },
+    {
+      "id": "network",
+      "name": "Network Configuration",
+      "level": 75
+    },
+    {
+      "id": "security",
+      "name": "Security Practices",
+      "level": 70
+    },
+    {
+      "id": "docker",
+      "name": "Docker",
+      "level": 60
+    }
+  ]
+}

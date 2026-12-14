@@ -1,0 +1,30 @@
+[
+  {
+    "id": "aws-saa",
+    "name": "AWS Certified Solutions Architect – Associate",
+    "issuer": "Amazon Web Services",
+    "date": "November 2025",
+    "status": "active"
+  },
+  {
+    "id": "aws-ccp",
+    "name": "AWS Certified Cloud Practitioner",
+    "issuer": "Amazon Web Services",
+    "date": "March 2023",
+    "status": "expired"
+  },
+  {
+    "id": "google-it-support",
+    "name": "Google IT Support Professional Certificate",
+    "issuer": "Google",
+    "date": "October 2021",
+    "status": "training"
+  },
+  {
+    "id": "apisec",
+    "name": "APIsec University API security courses",
+    "issuer": "APIsec University",
+    "date": "",
+    "status": "training"
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "framework": "nextjs",
+  "buildCommand": "pnpm run build",
+  "installCommand": "pnpm install --no-frozen-lockfile",
+  "outputDirectory": ".next",
+  "env": {
+    "NEXT_SKIP_VULNERABLE_VERSIONS": "1"
+  }
+}
